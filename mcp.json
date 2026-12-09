@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "leadcapture": {
+      "url": "https://my.leadcapture.io/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LEADCAPTURE_API_KEY}"
+      }
+    }
+  }
+}

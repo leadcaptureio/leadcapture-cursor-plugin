@@ -1,0 +1,36 @@
+{
+  "name": "leadcapture",
+  "displayName": "LeadCapture",
+  "version": "1.0.0",
+  "description": "Capture and qualify leads with verified data. Build and run your own branded lead funnels from Cursor.",
+  "author": {
+    "name": "LeadCapture",
+    "email": "support@leadcapture.io",
+    "url": "https://leadcapture.io"
+  },
+  "homepage": "https://leadcapture.io/mcp/",
+  "repository": "https://github.com/leadcaptureio/leadcapture-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "lead generation",
+    "lead funnels",
+    "forms",
+    "landing pages",
+    "lead delivery",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "LEADCAPTURE_API_KEY": {
+        "type": "string",
+        "title": "LeadCapture API key",
+        "description": "Agent Access key from LeadCapture (Agent Access page), or a sandbox key the connect-leadcapture skill requests for you. Never commit it to git."
+      }
+    },
+    "required": [
+      "LEADCAPTURE_API_KEY"
+    ]
+  }
+}
